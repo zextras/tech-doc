@@ -38,9 +38,7 @@ Commands regarding Powerstore module
       powerstore/carbonio_powerstore_getHsmPolicy.rst
       powerstore/carbonio_powerstore_getServices.rst
       powerstore/carbonio_powerstore_getVolumeStats.rst
-      powerstore/carbonio_powerstore_Indexing_content-extraction-tool_add.rst
       powerstore/carbonio_powerstore_Indexing_content-extraction-tool_list.rst
-      powerstore/carbonio_powerstore_Indexing_content-extraction-tool_remove.rst
       powerstore/carbonio_powerstore_mailboxMove.rst
       powerstore/carbonio_powerstore_monitor.rst
       powerstore/carbonio_powerstore_runBulkDelete.rst
