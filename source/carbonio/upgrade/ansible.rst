@@ -19,9 +19,8 @@ Before starting the upgrade procedure with Ansible, take the following points in
 * The latest version of the ``carbonio_upgrade`` Ansible Galaxy collection must be installed.
 * This upgrade procedure also works if Carbonio was originally installed manually, as long as the
   inventory is correctly filled with your infrastructure data.
-* The current Carbonio version is not relevant:
-  you can upgrade from any supported version and the system will be upgraded to the
-  latest available release.
+* This upgrade procedure is compatible with the three latest Carbonio releases.
+  For example, if the latest release is |current|, the upgrade procedure is compatible with |prev| and |preprevious|.
 * The Ansible Galaxy collection updates **all system packages** available from the
   enabled repositories, not only Carbonio packages.
   To avoid unintended upgrades, disable or comment out any repositories you do not
