@@ -30,12 +30,12 @@ copyright = ': ZEXTRAS'
 author = 'The Zextras Team'
 
 # this variable is used in the  upgrade procedure, remember to change it together with the release. Since upgrade doesn't discriminate on patch number, we do not need the last cipher.
-previous_release = '26.6'
-preprevious_release = '26.3'
+previous_release = '26.9'
+preprevious_release = '26.6'
 
 
 # The full version, including alpha/beta/rc tags
-release = '26.9.0'
+release = '26.12.0'
 version = release
 
 # -- General configuration ---------------------------------------------------
