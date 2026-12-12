@@ -1,5 +1,5 @@
 library(
-    identifier: 'jenkins-lib-common@v5.6.6',
+    identifier: 'jenkins-lib-common@v5.6.7',
     retriever: modernSCM([
         $class: 'GitSCMSource',
         remote: 'git@github.com:zextras/jenkins-lib-common.git',
