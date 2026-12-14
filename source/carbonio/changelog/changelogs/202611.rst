@@ -1,0 +1,64 @@
+
+Changelog 2026-11
+=================
+
+
+New and Updated Content
+-----------------------
+
+.. rubric:: 202611-2143 Published split domain article in knowledge base
+
+Documented the primary and secondary split domain scenarios for Carbonio in the knowledge base. The published article provided administrators with detailed instructions for managing split domain configurations.
+
+
+.. rubric:: 202611-2120 Updated Carbonio VideoServer network mapping requirements
+
+Updated the firewall and IP change documentation to clarify that the nat_1_1_mapping address must be reachable from both internal and external networks. These changes ensured that video meetings function correctly for all participants regardless of their network location.
+
+
+.. rubric:: 202611-2107 Documented mail folder import and export management
+
+Updated the documentation to include instructions for enabling and disabling the mail folder import and export functionality. The guide explained how sysadmins can manage this feature through the Admin Panel at both the COS and individual account levels.
+
+
+.. rubric:: 202611-2080 Published Monitoring Services Inventory and Explanations
+
+Documented the configurations and explanations for monitoring services available during package installation. These articles provided users with a comprehensive inventory and detailed guidance on the expected outcomes of the related service setups.
+
+
+.. rubric:: 202611-2071 Updated antivirus and antispam management documentation
+
+Renamed the public documentation page to Updater signature management and moved the mail security services content to the private portal. These changes ensured that the documentation accurately reflected the current limitations and procedures for managing security daemons in Carbonio.
+
+
+.. rubric:: 202611-1914 Published MTA server management documentation article
+
+Published a new article detailing MTA server monitoring and mail queue management for Carbonio administrators. This provided guidance on using Postfix commands and tracking messages to ensure efficient mail flow troubleshooting.
+
+
+.. rubric:: 202611-1313 Documented authentication log patterns for Carbonio monitoring
+
+Detailed information about log records and keywords for monitoring authentication mechanisms was added to the documentation. This update enabled users to identify specific patterns in audit logs for better system analysis and troubleshooting.
+
+*****
+
+Bugfix List
+-----------
+
+.. rubric:: 202611-2127 Updated S3 migration notice in Carbonio changelog
+
+Corrected the misleading storage migration notice in the Carbonio 26.9.0 changelog to clarify that only custom scripts required manual updates. Specified that existing connector configurations migrated automatically to the Standard S3 model during the upgrade process.
+
+
+.. rubric:: 202611-2109 Updated storage and quota API documentation links
+
+Corrected the storage quota API versioning and improved navigation by adding missing links to the documentation menu. Clarified the usage of storage APIs to ensure users can easily distinguish between different management pages.
+
+
+.. rubric:: 202611-2096 Updated MTA reload command in IP change documentation
+
+Replaced the incorrect postfix reload command with the systemd-based restart command for Ubuntu 24.04 and RHEL 9. This ensured that the MTA service correctly applied configuration changes during a private IP address modification.
+
+*****
+
+End of changelog
