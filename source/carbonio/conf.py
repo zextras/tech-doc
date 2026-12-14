@@ -30,11 +30,12 @@ copyright = ': ZEXTRAS'
 author = 'The Zextras Team'
 
 # this variable is used in the  upgrade procedure, remember to change it together with the release. Since upgrade doesn't discriminate on patch number, we do not need the last cipher.
-previous_release = '26.3'
+previous_release = '26.9'
+preprevious_release = '26.6'
 
 
 # The full version, including alpha/beta/rc tags
-release = '26.9.0'
+release = '26.12.0'
 version = release
 
 # -- General configuration ---------------------------------------------------
@@ -58,7 +59,8 @@ rst_prolog = """
 .. |storage| replace:: Carbonio Storage
 .. |prev| replace:: :strong:`%s`
 .. |current| replace:: :strong:`%s`
-""" %(previous_release, release)  + open("replace.txt").read()
+.. |preprevious| replace:: :strong:`%s`
+""" % (previous_release, release.split('.')[0] + '.' + release.split('.')[1], preprevious_release) + open("replace.txt").read()
 
 # -- Configuration of extensions ---------------------------------------------
 

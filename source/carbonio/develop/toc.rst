@@ -55,6 +55,13 @@ Choose the guide for the API technology you intend to use.
 
    API Authentication <api-authentication/toc>
 
+LDAP Attributes Reference
+-------------------------
+
+When developing integrations or interacting with Carbonio through its APIs, you may need to inspect the LDAP attributes associated with directory objects.
+
+The `Carbonio Mailbox Attributes Table <../../../attr/index.html>`_ provides an interactive reference to mailbox server LDAP attributes and object classes, including their definitions, properties, flags, and associated object classes.
+
 
 
 

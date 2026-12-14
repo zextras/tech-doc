@@ -1,21 +1,17 @@
 Carbonio Directory Attributes
 =============================
 
-This section provides a complete reference of all Carbonio directory attributes,
-including classes, object classes, flags, and metadata filters.
+This section provides a reference of Carbonio directory attributes and LDAP object classes, including their properties, flags, and metadata.
 
 ....
 
-Click on this card to open a dedicated page with the table of related attributes.
+The `Carbonio Mailbox Attributes Table <../../../attr/index.html>`_ provides an interactive reference for exploring LDAP attributes and object classes used by the Carbonio Mailbox Server.
 
-.. card:: Carbonio Mailbox Attributes Table
-   :link: ../../../attr/index.html
-   :link-type: url
-   :class-title: sd-font-weight-bold
+The table includes:
 
-   - **Attributes**: Interactive table with search and filtering capabilities for **mailbox server** attributes
-   - **Object Classes View**: Dedicated view for browsing and inspecting LDAP object classes used by the **mailbox server**
-   - **Faceted Filtering**: Advanced filtering options by class, type, flags, and state for easier data exploration
+* **Attributes:** A searchable, filterable catalog of mailbox server attributes and their definitions.
+* **Object Classes:** A dedicated view for browsing and inspecting LDAP object classes.
+* **Faceted Filtering:** Filtering options based on class, type, flags, and state to help narrow down results.
 
 
 
