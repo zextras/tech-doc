@@ -1,4 +1,4 @@
-Starting from **25.3** release, the :file:`/etc/janus/janus.jcfg`
+During the installation process, the :file:`/etc/janus/janus.jcfg`
 configuration file will be updated automatically to include the |vs|
 `public` IP address (i.e., the one that will accept incoming
 connections to the |vs|) using a :command:`curl` call.

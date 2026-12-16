@@ -35,10 +35,4 @@ The second step is to create the database.
 
    # su - postgres -c "psql --command=\"CREATE DATABASE carbonio_adm owner carbonio_adm;\""
 
-You can manually delete the variable--and the password it stores-- at
-any moment with the command below, but remember that you need it in
-the next step.
 
-.. code:: console
-
-   # unset DB_ADM_PWD
