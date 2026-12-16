@@ -31,14 +31,7 @@ configure the PostgreSQL 16 database.
 
 .. _installation-step1:
 
-Step 1: Repository Configuration
---------------------------------
-
-.. include:: /_includes/_installation/step-repo-conf.rst
-
-.. _installation-step2:
-
-Step 2: Setting Hostname
+Step 1: Setting Hostname
 ------------------------
 
 .. include:: /_includes/_installation/steps-hostname.rst
@@ -47,6 +40,15 @@ Step 2: Setting Hostname
 .. div:: sd-fs-5
 
    :octicon:`gear` Installation task
+
+.. _installation-step2:
+
+
+Step 2: Repository Configuration
+--------------------------------
+
+.. include:: /_includes/_installation/step-repo-conf.rst
+
 
 .. _installation-step3:
 
@@ -71,21 +73,7 @@ Step 4: Configure Firewall
 
 .. _installation-step5:
 
-Step 5: Configure |vs|
-----------------------
-
-.. include:: /_includes/_installation/note-janus.rst
-
-Enable and start the service with the commands
-
-.. code:: console
-
-   # systemctl enable carbonio-videoserver.service
-   # systemctl start  carbonio-videoserver.service
-
-.. _installation-step6:
-
-Step 6: Bootstrap |product|
+Step 5: Bootstrap |product|
 ---------------------------
 
 .. include:: /_includes/_installation/step-bootstrap.rst
@@ -99,21 +87,28 @@ Step 6: Bootstrap |product|
 The next steps concern the configuration and setup of the various
 |product| components.
 
-.. _installation-step7:
+.. _installation-step6:
 
-Step 7: Setup |mesh|
+Step 6: Setup |mesh|
 --------------------
 
 .. include:: /_includes/_installation/mesh.rst
 
 .. include:: /_includes/_installation/pset.rst
 
-Now restart the **carbonio-ws-collaboration-sidecar** service with:
+.. _installation-step7:
+
+Step 7: Configure |vs|
+----------------------
+
+.. include:: /_includes/_installation/note-janus.rst
+
+Enable and start the service with the commands
 
 .. code:: console
 
-   # systemctl restart  carbonio-ws-collaboration-sidecar.service
-
+   # systemctl enable carbonio-videoserver.service
+   # systemctl start  carbonio-videoserver.service
 
 .. _installation-step8:
 
