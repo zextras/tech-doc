@@ -6,7 +6,7 @@ connections to the |vs|) using a :command:`curl` call.
 .. rubric:: Different IPs for outgoing and incoming traffic
 
 This might be incorrect in case the Node setup has different IP
-addresses for incoming and outgoing traffic, for example:
+public addresses for incoming and outgoing traffic, for example:
 
 * the incoming traffic to the |vs| node is routed using IP address
   **203.0.113.102**
