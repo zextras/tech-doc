@@ -23,12 +23,34 @@ information and options that can be modified. When editing a user's
 account, most of the option are the same that can be found in the
 :ref:`ap-new-account` section and are organised in tabs.
 
-On the panel's top right corner, buttons allow to
-:bdg-primary-line:`VIEW MAIL` of the user, that is, to access the
-user's mailbox and to :bdg-warning-line:`DELETE` the user. Upon
-deletion, all the e-mails, contacts, calendars, and files owned by the
+Delete a User Account and Its Data
+----------------------------------
+
+On the panel's top right corner, a button allow to :bdg-danger-line:`DELETE` the user.
+Upon deletion, all the e-mails, contacts, calendars, and files owned by the
 user will be deleted: in other words, all user's blobs and associated
 metadata will be removed from |product|.
+
+Enable or Disable Login as User
+--------------------------------
+
+The **Login as user** feature must first be enabled globally by a global administrator. For more information, see :ref:`Globally Enable or Disable Login as User in the Admin Console <conf-module>`.
+
+Once the feature is enabled globally, a global administrator can control whether individual administrators are allowed to use it.
+
+To enable or disable the feature for an administrator:
+
+1. Go to **Domains > Accounts**.
+2. Select the account you want to configure.
+3. Open the **Administration** section.
+4. Use the **Show "Login as User"** switch to enable or disable the feature for that administrator.
+
+When the **Login as user** permission is granted to an administrator, a new :bdg-primary-line:`LOGIN AS USER` button appears in the top-right corner of the panel, beside the :bdg-danger-line:`DELETE` button.
+
+Clicking this button allows the administrator to access the selected user's mail account.
+
+COS Inheritance and User-Level Overrides
+----------------------------------------
 
 Options defined in the user's COS are inherited, but can be modified
 for any individual user. The values that have been modified are
@@ -121,7 +143,7 @@ restore the COS value.
          :columns: 4
          :class-body: sd-text-center
 
-         .. button-ref:: act-gen
+         .. button-ref:: act-adm
             :color: primary
             :class: sd-fs-5
             :click-parent:
@@ -519,19 +541,24 @@ restore the COS value.
    :class-title: sd-text-primary
 
    You can choose if the user can play one or more Administration
-   Components in |product|.
+   roles in |product|.
 
-   By toggling the *Global Administration* switch you can promote
+   By toggling the **Global Administration** switch you can promote
    or demote the user to Global Administrator or vice versa. In
-   this case, the *Delegated Administration* switch will disappear,
+   this case, the **Delegated Administration** switch will disappear,
    because the Global Administrator already has all the Rights.
 
-   If you toggle the *Delegated Administration* switch. you can
+   If you toggle the **Delegated Administration** switch, you can
    then select one domain and assign to the user one of the
-   available Components from the drop downs. Multiple Components can be
+   available roles from the drop downs. Multiple roles can be
    assigned, even on the same domain: for example, a user can be a
    :ref:`HelpDesk Administrator <ap-helpdesk-admins>` and a
    :ref:`Group Administrator <ap-group-admins>`.
+
+   Use the **Show "Login as User"** switch to enable or disable the "Login as User" feature.
+   When the **Login as user** permission is granted to an administrator, a new :bdg-primary-line:`LOGIN AS USER` button
+   appears in the top-right corner of the panel, beside the :bdg-danger-line:`DELETE` button.
+   Clicking this button allows the administrator to access the selected user's mail account.
 
 .. _act-dlg:
 

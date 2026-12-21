@@ -23,6 +23,7 @@ Interface)`.
       advancedadmin
       ldap
       carbonioadmin
+      carbonioconf
       carbonioauth
       carboniodocs
       carboniobackup
