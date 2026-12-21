@@ -34,20 +34,6 @@ The content is organised in multiple parts:
 
          basics/general
 
-   .. grid-item-card:: Upgrade
-      :columns: 12 12 6 6
-      :class-title: sd-font-weight-bold sd-fs-4
-      :link-type: doc
-      :link: upgrade/toc
-
-      Links to all changelogs of |product|'s components on GitHub
-      repositories and directions to carry out the upgrade
-
-      .. toctree::
-         :hidden:
-
-         upgrade/toc
-
    .. grid-item-card:: Architecture
       :columns: 12 12 6 6
       :class-title: sd-font-weight-bold sd-fs-4
@@ -73,6 +59,20 @@ The content is organised in multiple parts:
          :hidden:
 
          install/toc
+
+   .. grid-item-card:: Upgrade
+      :columns: 12 12 6 6
+      :class-title: sd-font-weight-bold sd-fs-4
+      :link-type: doc
+      :link: upgrade/toc
+
+      Links to all changelogs of |product|'s components on GitHub
+      repositories and directions to carry out the upgrade
+
+      .. toctree::
+         :hidden:
+
+         upgrade/toc
 
 
    .. grid-item-card:: Admin by Graphical User Interface
@@ -136,19 +136,6 @@ The content is organised in multiple parts:
 
          develop/toc
 
-   .. grid-item-card:: Glossary
-      :columns: 12 12 6 6
-      :class-title: sd-font-weight-bold sd-fs-4
-      :link-type: doc
-      :link: glossary
-
-      Glossary of relevant terms
-
-      .. toctree::
-         :hidden:
-
-         glossary
-
    .. grid-item-card:: About the Documentation
       :columns: 12 12 6 6
       :class-title: sd-font-weight-bold sd-fs-4
@@ -161,6 +148,19 @@ The content is organised in multiple parts:
          :hidden:
 
          about/toc
+
+   .. grid-item-card:: Glossary
+      :columns: 12 12 6 6
+      :class-title: sd-font-weight-bold sd-fs-4
+      :link-type: doc
+      :link: glossary
+
+      Glossary of relevant terms
+
+      .. toctree::
+         :hidden:
+
+         glossary
 
    .. grid-item-card:: Index
       :columns: 12 12 6 6
