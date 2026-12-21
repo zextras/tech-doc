@@ -42,19 +42,6 @@ The documentation is organized into the following sections:
 
          basics/general
 
-   .. grid-item-card:: Upgrade
-      :columns: 12 12 6 6
-      :class-title: sd-font-weight-bold sd-fs-4
-      :link-type: doc
-      :link: upgrade/toc
-
-      Upgrade guides and version changelogs
-
-      .. toctree::
-         :hidden:
-
-         upgrade/toc
-
    .. grid-item-card:: Architecture
       :columns: 12 12 6 6
       :class-title: sd-font-weight-bold sd-fs-4
@@ -79,7 +66,20 @@ The documentation is organized into the following sections:
       .. toctree::
          :hidden:
 
-         install/toc
+         install/toc   
+
+   .. grid-item-card:: Upgrade
+      :columns: 12 12 6 6
+      :class-title: sd-font-weight-bold sd-fs-4
+      :link-type: doc
+      :link: upgrade/toc
+
+      Upgrade guides and version changelogs
+
+      .. toctree::
+         :hidden:
+
+         upgrade/toc
 
    .. grid-item-card:: Admin by Graphical User Interface
       :columns: 12 12 6 6
@@ -134,40 +134,6 @@ The documentation is organized into the following sections:
 
          develop/toc
 
-   .. grid-item-card:: Glossary
-      :columns: 12 12 6 6
-      :class-title: sd-font-weight-bold sd-fs-4
-      :link-type: doc
-      :link: glossary
-
-      Glossary of relevant terms
-
-      .. toctree::
-         :hidden:
-
-         glossary
-
-   .. grid-item-card:: About the Documentation
-      :columns: 12 12 6 6
-      :class-title: sd-font-weight-bold sd-fs-4
-      :link-type: doc
-      :link: changelog/toc
-
-      A list of changes made to the documentation
-
-      .. toctree::
-         :hidden:
-
-         changelog/toc
-
-   .. grid-item-card:: Index
-      :columns: 12 12 6 6
-      :class-title: sd-font-weight-bold sd-fs-4
-      :link-type: ref
-      :link: genindex
-
-      List of relevant topics
-
    .. grid-item-card::  Command Line Reference
       :columns: 12 12 6 6
       :class-title: sd-font-weight-bold sd-fs-4
@@ -195,3 +161,39 @@ The documentation is organized into the following sections:
          :hidden:
 
          attrs/toc
+
+   .. grid-item-card:: About the Documentation
+      :columns: 12 12 6 6
+      :class-title: sd-font-weight-bold sd-fs-4
+      :link-type: doc
+      :link: changelog/toc
+
+      A list of changes made to the documentation
+
+      .. toctree::
+         :hidden:
+
+         changelog/toc
+
+   .. grid-item-card:: Glossary
+      :columns: 12 12 6 6
+      :class-title: sd-font-weight-bold sd-fs-4
+      :link-type: doc
+      :link: glossary
+
+      Glossary of relevant terms
+
+      .. toctree::
+         :hidden:
+
+         glossary
+
+   .. grid-item-card:: Index
+      :columns: 12 12 6 6
+      :class-title: sd-font-weight-bold sd-fs-4
+      :link-type: ref
+      :link: genindex
+
+      List of relevant topics
+
+
