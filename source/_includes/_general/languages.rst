@@ -15,7 +15,7 @@ languages
          "Hindi","hi"
          "Indonesian","id"
          "Italian","it"
-         "Brazilian Portuguese (BR)","pt"
+         "Portuguese","pt"
          "Russian","ru"
          "Spanish","es"
          "Thai","th"
