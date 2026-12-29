@@ -542,12 +542,16 @@ restore the COS value.
 
    You can choose if the user can play one or more Administration
    roles in |product|.
+   
+   .. rubric:: Global Administration
 
    By toggling the **Global Administration** switch you can promote
    or demote the user to Global Administrator or vice versa. In
    this case, the **Delegated Administration** switch will disappear,
    because the Global Administrator already has all the Rights.
 
+   .. rubric:: Delegated Administration
+   
    If you toggle the **Delegated Administration** switch, you can
    then select one domain and assign to the user one of the
    available roles from the drop downs. Multiple roles can be
@@ -555,6 +559,8 @@ restore the COS value.
    :ref:`HelpDesk Administrator <ap-helpdesk-admins>` and a
    :ref:`Group Administrator <ap-group-admins>`.
 
+   .. rubric:: Show "Login as User"
+   
    Use the **Show "Login as User"** switch to enable or disable the "Login as User" feature.
    When the **Login as user** permission is granted to an administrator, a new :bdg-primary-line:`LOGIN AS USER` button
    appears in the top-right corner of the panel, beside the :bdg-danger-line:`DELETE` button.
