@@ -1,29 +1,26 @@
 
-ClamAV abilities include loading external signatures, which are lists
-of hashes or fingerprints of viruses organised into so-called *signature
-database*, used to recognise a broader range of possible threats sent by
-e-mail.
+|product| uses ``carbonio-avdb-updater`` to download additional antivirus
+signatures for ClamAV.
 
-There are many signatures provider that ClamAV can use, most of them
-licenced as Open Source; however using multiple signature databases
-may not always result in a higher precision of the ClamAV
-engine. Indeed, using too many signature databases may in some
-circumstances lead to false positive, therefore marking legitimate
-e-mails as as virus and send them to the quarantine or
-deleted. Moreover, since the signatures are loaded in RAM to allow for
-faster checks, this can lead to high CPU usage and, in case of a DB or
-a signature is corrupted or not 100% compatible, to the failure of the
-whole ClamAV engine.
+In |product| 26.12, the updater runs on Quarkus. It serves the signatures
+on port ``10000``. On each MTA Node, the ClamAV sidecar connects
+directly to ``carbonio-avdb-updater``.
 
-For this reasons, |product| receives its signatures by a security
-partner, which are guaranteed to be 100% compatible with ClamAV and
-reduce the risk of false positives. In order to keep the signatures
-updated, |product| implements a system service,
-``carbonio-avdb-updater``.
+The signatures are available only through the internal service mesh.
+You cannot download them from the public Proxy. The Proxy no longer
+serves signatures through nginx. It no longer registers
+``carbonio-clamav-signature-provider``.
 
-To install it (in case it is not already present), login to the **Proxy Node**
-then update the list of packages to make sure the latest version is picked up
-and install the updater
+Install the Updater Package
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If the updater is already installed, see :ref:`clamav-upgrade-sigs`.
+
+Install the ``carbonio-avdb-updater`` package on **one Node only** for
+the entire |product| installation. This is usually a Proxy Node.
+All MTA Nodes use the same updater.
+
+On the selected Node, run the command for your operating system as the |ru|.
 
 .. tab-set::
 
@@ -50,6 +47,22 @@ To complete the installation, run
 The command will ask for the password stored in the
 :file:`/var/lib/service-discover/password` on the *Directory Leader*
 Node (i.e., the node on which the Mesh server is installed).
+
+.. _clamav-upgrade-sigs:
+
+Upgrade Order for |product| 26.12
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Before you upgrade, move any custom settings from
+:file:`/opt/zextras/conf/avdb-updater-config.properties` to a
+``systemd`` override. See :ref:`clamav-conf-sigs`.
+
+Upgrade the Nodes in this order. After **each step**, run
+``pending-setups -a`` as the |ru| on each Node you upgraded in that step.
+
+#. Upgrade the Node that runs ``carbonio-avdb-updater``.
+#. Upgrade **every MTA Node** (ClamAV).
+#. Upgrade **every Proxy Node**.
 
 Verify Signature Status
 ~~~~~~~~~~~~~~~~~~~~~~~
