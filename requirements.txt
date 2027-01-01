@@ -1,4 +1,4 @@
-Sphinx==8.2.3
+Sphinx==9.2.0
 sphinx-design
 sphinx_rtd_theme
 sphinx-book-theme
